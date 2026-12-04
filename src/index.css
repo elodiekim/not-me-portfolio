@@ -1,7 +1,9 @@
 @import 'tailwindcss';
 
 @theme {
-  --font-sans: 'SUIT Variable', 'SUIT', system-ui, sans-serif;
+  /* English falls through to Work Sans; Korean has no glyphs there, so it
+     falls further to SUIT — same two-tier pattern as h1/h2's Sora→SUIT. */
+  --font-sans: 'Work Sans', 'SUIT Variable', 'SUIT', system-ui, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, monospace;
   --color-primary: #ffb400;
   --color-primary-dark: #d99600;
