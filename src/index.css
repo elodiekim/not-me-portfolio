@@ -1,7 +1,7 @@
 @import 'tailwindcss';
 
 @theme {
-  --font-sans: 'Pretendard Variable', 'Pretendard', system-ui, sans-serif;
+  --font-sans: 'IBM Plex Sans KR', system-ui, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, monospace;
   --color-primary: #ffb400;
   --color-primary-dark: #d99600;
@@ -35,5 +35,5 @@ body {
 
 h1,
 h2 {
-  font-family: 'Sora', 'Pretendard Variable', 'Pretendard', system-ui, sans-serif;
+  font-family: 'Sora', 'IBM Plex Sans KR', system-ui, sans-serif;
 }
