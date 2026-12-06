@@ -28,6 +28,9 @@ export default function Footer() {
           </a>
         </div>
         <p className="text-xs text-neutral-400">{t.tagline}</p>
+        {/* App's own version (package.json/app.json in notme-app) — bump by
+            hand alongside that repo's version, same as the screenshots. */}
+        <span className="font-mono text-[11px] text-neutral-300 dark:text-neutral-700">NotMe v1.0.0</span>
       </Container>
     </footer>
   )
